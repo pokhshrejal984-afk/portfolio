@@ -1,0 +1,25 @@
+body{
+    background-color: lightblue;
+}
+@media(max-width:1000px){
+    body{
+        background-color: pink;
+    }
+}
+.hero{
+    display:flex;
+    flex-direction: center;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+    padding:40px;
+}
+@media(max-width:400px){
+    body{
+        display:flex;
+    align-items:center;
+    gap:20px;
+    padding:40px;
+    }
+}
+

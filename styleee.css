@@ -1,0 +1,16 @@
+.parent{
+    padding:10px;
+    background-color:blue;
+    width:400px;
+    height:250px;
+    display:flex;
+    justify-content: right;
+    align-items:end;
+    gap:20px;
+}
+.child{
+    background-color: red;
+    height: 40px;
+    width: 40px;
+    border:2px solid black;
+}

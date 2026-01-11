@@ -1,0 +1,25 @@
+ body {
+
+     background-color: rgb(73, 73, 178);
+ }
+
+ h1 {
+     color: white;
+     font-size: 50px;
+ }
+
+ p {
+     color: white;
+ }
+
+ button {
+     color: white;
+     background-color: orange;
+     margin-left: 95px;
+ }
+ .box{
+    display flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+ }
